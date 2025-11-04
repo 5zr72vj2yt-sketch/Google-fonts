@@ -1,0 +1,32 @@
+.container {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.page {
+    font-family: "Roboto", "Zen Kaku Gothic New", sans-serif;
+}
+
+.title {
+    font-family: "Roboto", "Zen Kaku Gothic New", sans-serif;
+}
+
+.poem-text {
+    font-family: "Roboto", "Zen Kaku Gothic New", sans-serif;
+}
+.container {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.page {
+    font-family: "Montserrat", sans-serif;
+}
+
+.title {
+    font-family: "Montserrat", sans-serif;
+}
+
+.poem-text {
+    font-family: "Montserrat", sans-serif;
+}
